@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# Virtual Environment
+venv/
+env/
+.env/
+.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Environment variables
+.env
+.env.local
+
+# Trained model files (large binary files — regenerate by running notebooks)
+notebooks/*.keras
+notebooks/*.h5
+*.keras
+*.h5
+
+# Dataset (large — download via kagglehub as described in notebook 01)
+data/
+
+# Kaggle credentials
+.kaggle/
+kaggle.json
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Logs & profiling
+*.log
+logs/
+runs/
