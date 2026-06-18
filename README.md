@@ -100,7 +100,7 @@ Alzheimer_CNN_Projesi/
 ### 1. Repoyu klonlayın
 
 ```bash
-git clone https://github.com/yourusername/Alzheimer-MRI-Classification-CNN.git
+git clone https://github.com/YusufTufan/Alzheimer-MRI-Classification-CNN.git
 cd Alzheimer-MRI-Classification-CNN
 ```
 
