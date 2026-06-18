@@ -132,6 +132,6 @@ notebooks/02_model_egitimi.ipynb           ← Tüm modelleri eğitir ve değerl
 
 ## Yazar
 
-**Yusuf Tufan**  
-Yapay Zeka, Bilgisayarlı Görü ve Hesaplamalı Sinir Bilimi alanlarına ilgi duymaktadır.
+*Yusuf Tufan*  
+
 ---
